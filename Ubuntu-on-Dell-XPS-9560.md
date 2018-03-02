@@ -25,9 +25,9 @@ sudo woeusb --device ~/Downloads/Windows10.iso /dev/sda
 3. Power on Dell XPS 9560 Dell Laptop
 4. Press F12 to get to the boot menu
 5. Go to BIOS settings
-6. In System Configuration -> SDATA Operation, restore **RAID On* option
+6. In System Configuration -> SDATA Operation, restore `RAID On` option
 7. Save and reboot
 8. Press F12 to get to the boot menu
 9. Boot from USB drive
-10. Follow on-screen prompts until you get to **Choose an option** and choose **Troubleshoot**
-11. Proceed as you wish. **WARNING: Some options here wipe out all data on your hard drive!**.  I've chosen **Recover from Drive** and then **Just remove my files**
+10. Follow on-screen prompts until you get to `Choose an option` and choose `Troubleshoot`
+11. Proceed as you wish. **WARNING: Some options here wipe out all data on your hard drive!**.  I've chosen `Recover from Drive` and then `Just remove my files`.
