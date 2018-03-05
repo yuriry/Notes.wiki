@@ -4,7 +4,7 @@ These are my personal notes.  No guarantees are made that the instructions here 
 Information on how to reset or reinstall Windows 10 on a Dell computer [can be found here](http://www.dell.com/support/article/ae/en/aedhs1/sln297920/reset-or-reinstall-windows-10-on-your-dell-computer?lang=en).
 And [here is the link](http://www.dell.com/support/home/us/en/19/Drivers/OSISO/WT64A) to download recovery image for a Dell PC. It'll ask for the service tag and will offer a download link if the recovery image is available.
 ## Create bootable Windows 10 USB drive on Ubuntu
-- Install winusb
+- Install **woeusb**
 ```
 sudo add-apt-repository ppa:nilarimogard/webupd8 
 sudo apt-get update  
