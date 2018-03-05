@@ -34,3 +34,9 @@ sudo woeusb --device ~/Downloads/Windows10.iso /dev/sda
 12. After installation and reboot the system asked me to allow (`F12`) or to not allow (`ESC`) clearing TMP keys. I allowed, the system re-booted and Windows 10 was configured to the factory state.
 ## Install network drivers and run Windows Update
 After Windows 10 was configured to the factory state, WiFi was disabled. Go to [this page](http://www.dell.com/support/home/us/en/19/product-support/product/xps-15-9560-laptop/drivers) on a different computer, search for `WiFi` and download `Killer Wireless 1435 1535 WiFi Driver`.  Copy the downloaded executable to Dell XPS 9560 Laptop through a USB drive and install the driver.  Now the laptop can be connected to network and updated.
+## Windows 10 Fall Creators Update 1709
+This update took over two days to finish.  After numerous failures and system reboots, a link *Windows 10 Update Assistant* appeared on my desktop. Clicking this link and following on screen instructions is the key to finishing this update.  Just search *Windows 10 Fall Creators Update 1709 stuck* to see how painful this update is.
+
+After installing Windows 10 Fall Creators Update 1709, go to Settings -> Windows Update to install more updates.
+## Create a recovery drive
+The instructions on how to create recovery drive are available on [Microsoft support site](https://support.microsoft.com/en-us/help/4026852/windows-create-a-recovery-drive).  This is worth doing in case we need to recover to the latest Windows version.
