@@ -74,15 +74,21 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 9. Finish [the remaining steps](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop#0) of the installation wizard.
 10. After finishing installation, the installation wizard will ask to reboot the laptop.  After rebooting, the system will present the boot menu with various login options.
 ### Optional steps
-1. If your laptop freezes when starting Ubuntu, you may need to set ```nouveau.modeset=0``` at the end of ```linux``` line in the boot menu as described earlier.  After booting Ubuntu, you may want to add ```nouveau.modeset=0``` option to /etc/default/grub:
+#### Laptop freezes during boot
+If your laptop freezes when starting Ubuntu, you may need to set ```nouveau.modeset=0``` at the end of ```linux``` line in the boot menu as described earlier.  After booting Ubuntu, you may want to add ```nouveau.modeset=0``` option to /etc/default/grub:
 ```
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash nouveau.modeset=0"
 ``` 
 ```sudo update-grub``` will re-generate the grub boot menu using new settings.
 
-2. Run **Software Updater** to install the latest updates
-3. Install [Chrome browser](https://www.google.com/chrome/)
-4. Install nVidia video driver
+#### Update software
+Run **Software Updater** to install the latest updates
+
+#### Chrome browser
+Install [Chrome browser](https://www.google.com/chrome/)
+
+#### nVidia vido driver
+Install nVidia video driver
 ```
 sudo apt-get install nvidia-352
 ```
@@ -97,7 +103,8 @@ sudo rm /etc/X11/xorg.conf
 ```
 Do not forget to restore ```nouveau.modeset=0``` option.
 
-4. If text in your grub boot menu is too small, follow [this post](http://blog.wxm.be/2014/08/29/increase-font-in-grub-for-high-dpi.html). In my case I had to increase the font size to 32:
+#### Font size in the grub boot menu
+If text in your grub boot menu is too small, follow [this post](http://blog.wxm.be/2014/08/29/increase-font-in-grub-for-high-dpi.html). In my case I had to increase the font size to 32:
 ```
 sudo grub-mkfont --output=/boot/grub/fonts/DejaVuSansMono32.pf2 \
   --size=32 /usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf
