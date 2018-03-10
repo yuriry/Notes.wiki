@@ -58,7 +58,7 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 ### Shrink Windows 10 partition
 1. Shutdown the laptop, insert bootable Ubuntu flash drive prepared earlier.
 2. Power on, press **F12** during startup, boot using the flash drive.
-3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **Ctl+X** or **F10** to boot Ununtu.
+3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **Ctl+X** or **F10** to boot Ubuntu.
 4. Launch GParted.  Select main partition occupied by Windows 10, resize it to the desired size.  In my case it was 128 GB.  Apply pending operations.
 5. Reboot Windows 10 [at least twice](https://gparted.org/faq.php#faq-7).  After the first reboot, in my case, the File Manager still showed the original disk size, but after the second reboot it showed correct size of 128 GB.
 
@@ -73,5 +73,9 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 8. Click **Continue** in **Write the changes to disks?** dialog.
 9. Finish [the remaining steps](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop#0) of the installation wizard.
 10. After finishing installation, the installation wizard will ask to reboot the laptop.  After rebooting, the system will present the boot menu with various login options.
-
+### Next steps
+If your laptop freezes when starting Ubuntu, you may need to set ```nouveau.modeset=0``` at the end of ```linux``` line in the boot menu as described earlier.  After booting Ubuntu, you may want to add ```nouveau.modeset=0``` option to /etc/default/grub:
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash nouveau.modeset=0"
+``` 
 
