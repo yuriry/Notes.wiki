@@ -89,6 +89,14 @@ sudo apt-get install nvidia-352
 The installation process will ask you to disable **Secure Boot** option.
 After installing nvidia-352 the ```nouveau.modeset=0``` option can be removed from the grub configuration.
 
+Personally I use nouveau video driver because Gnome desktop constantly crashes with nVidia driver and the screen is flickering a lot during system boot.  To uninstall nVidia driver, run:
+```
+sudo apt-get remove --purge nvidia-*
+sudo apt-get install ubuntu-desktop
+sudo rm /etc/X11/xorg.conf
+```
+Do not forget to restore ```nouveau.modeset=0``` option.
+
 4. If text in your grub boot menu is too small, follow [this post](http://blog.wxm.be/2014/08/29/increase-font-in-grub-for-high-dpi.html). In my case I had to increase the font size to 32:
 ```
 sudo grub-mkfont --output=/boot/grub/fonts/DejaVuSansMono32.pf2 \
