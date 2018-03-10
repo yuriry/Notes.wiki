@@ -82,4 +82,9 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet splash nouveau.modeset=0"
 
 2. Run **Software Updater** to install the latest updates
 3. Install [Chrome browser](https://www.google.com/chrome/)
-
+4. Install nVidia video driver
+```
+sudo apt-get install nvidia-352
+```
+The installation process will ask you to disable **Secure Boot** option.
+After installing nvidia-352 the ```nouveau.modeset=0``` option can be removed from the grub configuration.
