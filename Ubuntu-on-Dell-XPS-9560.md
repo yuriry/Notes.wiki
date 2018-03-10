@@ -55,3 +55,9 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 10. If you reboot again, **F12** -> **BIOS Setup** -> **SATA Operation**, SATA Operation should be **AHCI**.
 
 ### Install Ubuntu
+1. Shutdown the laptop, insert bootable Ubuntu flash drive prepared earlier.
+2. Power on, press **F12** during startup, boot using the flash drive.
+3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **F10** to boot.
+4. Click **Install Ubuntu 17.10** icon on the desktop.
+5. Select Language, connect to WiFi
+6. Select **Install third-party software for graphic and Wi-Fi hardware, Flash, MP3 and other media**, check **Turn off Secure Boot** and enter a password that is required later
