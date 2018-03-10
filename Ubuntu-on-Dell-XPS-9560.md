@@ -43,7 +43,7 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 
 ## Ubuntu Installation
 ### Change SATA Operation to AHCI
-1. **Change advanced Startup Options** -> **Restart Now** -> **Troubleshoot** -> **Advanced Options** -> **Startup Settings** -> **Restart**
+1. In Windows 10, type **Change advanced Startup Options** in Start menu, then **Restart Now** -> **Troubleshoot** -> **Advanced Options** -> **Startup Settings** -> **Restart**
 2. Press **F12** during restart, choose BIOS Setup from the menu on the screen.
 3. Go to **Settings** -> **System Configuration** -> **SATA Operation** and change SATA Operation from **RAID On** to **AHCI**.
 4. Read the message in the **Warning** dialog, and if you agree, press **Yes**.
