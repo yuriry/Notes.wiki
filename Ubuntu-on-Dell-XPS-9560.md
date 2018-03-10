@@ -78,6 +78,7 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 ```
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash nouveau.modeset=0"
 ``` 
+```sudo update-grub``` will re-generate the grub boot menu using new settings.
 2. Run **Software Updater** to install the latest updates
 3. Install [Chrome browser](https://www.google.com/chrome/)
 
