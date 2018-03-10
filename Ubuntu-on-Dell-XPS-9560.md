@@ -73,9 +73,11 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 8. Click **Continue** in **Write the changes to disks?** dialog.
 9. Finish [the remaining steps](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop#0) of the installation wizard.
 10. After finishing installation, the installation wizard will ask to reboot the laptop.  After rebooting, the system will present the boot menu with various login options.
-### Next steps
-If your laptop freezes when starting Ubuntu, you may need to set ```nouveau.modeset=0``` at the end of ```linux``` line in the boot menu as described earlier.  After booting Ubuntu, you may want to add ```nouveau.modeset=0``` option to /etc/default/grub:
+### Optional steps
+1. If your laptop freezes when starting Ubuntu, you may need to set ```nouveau.modeset=0``` at the end of ```linux``` line in the boot menu as described earlier.  After booting Ubuntu, you may want to add ```nouveau.modeset=0``` option to /etc/default/grub:
 ```
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash nouveau.modeset=0"
 ``` 
+2. Run **Software Updater** to install the latest updates
+3. Install [Chrome browser](https://www.google.com/chrome/)
 
