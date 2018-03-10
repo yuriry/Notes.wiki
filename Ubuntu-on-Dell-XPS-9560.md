@@ -1,21 +1,22 @@
 # Disclaimer
 These are my personal notes.  No guarantees are made that the instructions here will work for any other person.
 # Windows recovery
+When I first got this laptop, I deleted Windows 10 and installed Ubuntu
 Information on how to reset or reinstall Windows 10 on a Dell computer [can be found here](http://www.dell.com/support/article/ae/en/aedhs1/sln297920/reset-or-reinstall-windows-10-on-your-dell-computer?lang=en).
 And [here is the link](http://www.dell.com/support/home/us/en/19/Drivers/OSISO/WT64A) to download recovery image for a Dell PC. It'll ask for the service tag and will offer a download link if the recovery image is available.
 ## Create bootable Windows 10 USB drive on Ubuntu
-- Install **woeusb**
+1. Install **woeusb**
 ```
 sudo add-apt-repository ppa:nilarimogard/webupd8 
 sudo apt-get update  
 sudo apt-get install woeusb 
 ```
-- Plug in USB drive.  On my system, the device name is `/dev/sda`.
-- Unmount currently mounted partitions on USB drive.  In my case, the following was enough.
+2. Plug in USB drive.  On my system, the device name is `/dev/sda`.
+3. Unmount currently mounted partitions on USB drive.  In my case, the following was enough.
 ```
 umount /dev/sda1
 ```
-- Create bootable USB. **WARNING: this wipes out all data on USB drive!**
+4. Create bootable USB. **WARNING: this wipes out all data on USB drive!**
 ```
 sudo woeusb --device ~/Downloads/Windows10.iso /dev/sda
 ```
@@ -68,4 +69,9 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 4. Click **Install Ubuntu 17.10** icon on the desktop.
 5. Select Language, connect to WiFi
 6. Select **Install third-party software for graphic and Wi-Fi hardware, Flash, MP3 and other media**, check **Turn off Secure Boot** and enter a password that will be required later.
-7. In **Installation Type**, select **Something else** to install Ubuntu alongside Windows 10.
+7. If you shrank Windows 10 partition as described earlier, **Installation type** screen will offer **Install Ubuntu alongside Windows Boot Manager**.  Choose this option and click **Install Now**.
+8. Click **Continue** in **Write the changes to disks?** dialog.
+9. Finish [the remaining steps](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop#0) of the installation wizard.
+10. After finishing installation, the installation wizard will ask to reboot the laptop.  After rebooting, the system will present the boot menu with various login options.
+
+
