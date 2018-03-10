@@ -42,8 +42,8 @@ After installing Windows 10 Fall Creators Update 1709, go to Settings -> Windows
 ## Create a recovery drive
 The instructions on how to create recovery drive are available on [Microsoft support site](https://support.microsoft.com/en-us/help/4026852/windows-create-a-recovery-drive).  This is worth doing in case we need to recover to the latest Windows version.
 
-## Ubuntu Installation
-### Change SATA Operation to AHCI
+# Ubuntu Installation
+## Change SATA Operation to AHCI
 1. In Windows 10, type **Change advanced Startup Options** in Start menu, then **Restart Now** -> **Troubleshoot** -> **Advanced Options** -> **Startup Settings** -> **Restart**
 2. Press **F12** during restart, choose BIOS Setup from the menu on the screen.
 3. Go to **Settings** -> **System Configuration** -> **SATA Operation** and change SATA Operation from **RAID On** to **AHCI**.
@@ -55,14 +55,14 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 9. Reboot normally to Windows 10.
 10. If you reboot again, **F12** -> **BIOS Setup** -> **SATA Operation**, SATA Operation should be **AHCI**.
 
-### Shrink Windows 10 partition
+## Shrink Windows 10 partition
 1. Shutdown the laptop, insert bootable Ubuntu flash drive prepared earlier.
 2. Power on, press **F12** during startup, boot using the flash drive.
 3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **Ctl+X** or **F10** to boot Ubuntu.
 4. Launch GParted.  Select main partition occupied by Windows 10, resize it to the desired size.  In my case it was 128 GB.  Apply pending operations.
 5. Reboot Windows 10 [at least twice](https://gparted.org/faq.php#faq-7).  After the first reboot, in my case, the File Manager still showed the original disk size, but after the second reboot it showed correct size of 128 GB.
 
-### Install Ubuntu
+## Install Ubuntu
 1. Shutdown the laptop, insert bootable Ubuntu flash drive prepared earlier.
 2. Power on, press **F12** during startup, boot using the flash drive.
 3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **Ctl+X** or **F10** to boot Ununtu.
@@ -73,21 +73,21 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 8. Click **Continue** in **Write the changes to disks?** dialog.
 9. Finish [the remaining steps](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop#0) of the installation wizard.
 10. After finishing installation, the installation wizard will ask to reboot the laptop.  After rebooting, the system will present the boot menu with various login options.
-### Optional steps
-#### Laptop freezes during boot
+## Optional steps
+### Laptop freezes during boot
 If your laptop freezes when starting Ubuntu, you may need to set ```nouveau.modeset=0``` at the end of ```linux``` line in the boot menu as described earlier.  After booting Ubuntu, you may want to add ```nouveau.modeset=0``` option to /etc/default/grub:
 ```
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash nouveau.modeset=0"
 ``` 
 ```sudo update-grub``` will re-generate the grub boot menu using new settings.
 
-#### Update software
+### Update software
 Run **Software Updater** to install the latest updates
 
-#### Chrome browser
+### Chrome browser
 Install [Chrome browser](https://www.google.com/chrome/)
 
-#### nVidia vido driver
+### nVidia video driver
 Install nVidia video driver
 ```
 sudo apt-get install nvidia-352
@@ -103,7 +103,7 @@ sudo rm /etc/X11/xorg.conf
 ```
 Do not forget to restore ```nouveau.modeset=0``` option.
 
-#### Font size in the grub boot menu
+### Font size in the grub boot menu
 If text in your grub boot menu is too small, follow [this post](http://blog.wxm.be/2014/08/29/increase-font-in-grub-for-high-dpi.html). In my case I had to increase the font size to 32:
 ```
 sudo grub-mkfont --output=/boot/grub/fonts/DejaVuSansMono32.pf2 \
