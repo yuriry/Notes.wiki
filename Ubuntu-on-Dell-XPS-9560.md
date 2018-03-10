@@ -59,7 +59,7 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 2. Power on, press **F12** during startup, boot using the flash drive.
 3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **Ctl+X** or **F10** to boot Ununtu.
 4. Launch GParted.  Select main partition occupied by Windows 10, resize it to the desired size.  In my case it was 128 GB.  Apply pending operations.
-5. Reboot Windows 10 at least twice.  After the first reboot, in my case, the File Manager still showed the original disk size, but after the second reboot it showed correct size of 128 GB.
+5. Reboot Windows 10 [at least twice](https://gparted.org/faq.php#faq-7).  After the first reboot, in my case, the File Manager still showed the original disk size, but after the second reboot it showed correct size of 128 GB.
 
 ### Install Ubuntu
 1. Shutdown the laptop, insert bootable Ubuntu flash drive prepared earlier.
