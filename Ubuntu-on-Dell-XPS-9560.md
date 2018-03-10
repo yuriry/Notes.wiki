@@ -54,10 +54,18 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 9. Reboot normally to Windows 10.
 10. If you reboot again, **F12** -> **BIOS Setup** -> **SATA Operation**, SATA Operation should be **AHCI**.
 
+### Shrink Windows 10 partition
+1. Shutdown the laptop, insert bootable Ubuntu flash drive prepared earlier.
+2. Power on, press **F12** during startup, boot using the flash drive.
+3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **Ctl+X** or **F10** to boot Ununtu.
+4. Launch GParted.  Select main partition occupied by Windows 10, resize it to the desired size.  I resized Windows 10 partition to 128 GB.  Apply pending operations.
+5. Reboot Windows 10 at least twice.  After the first reboot, in my case, the File Manager still showed the original disk size, but after the second reboot it showed correct size of 128 GB.
+
 ### Install Ubuntu
 1. Shutdown the laptop, insert bootable Ubuntu flash drive prepared earlier.
 2. Power on, press **F12** during startup, boot using the flash drive.
-3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **F10** to boot.
+3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **Ctl+X** or **F10** to boot Ununtu.
 4. Click **Install Ubuntu 17.10** icon on the desktop.
 5. Select Language, connect to WiFi
-6. Select **Install third-party software for graphic and Wi-Fi hardware, Flash, MP3 and other media**, check **Turn off Secure Boot** and enter a password that is required later
+6. Select **Install third-party software for graphic and Wi-Fi hardware, Flash, MP3 and other media**, check **Turn off Secure Boot** and enter a password that will be required later.
+7. In **Installation Type**, select **Something else** to install Ubuntu alongside Windows 10.
