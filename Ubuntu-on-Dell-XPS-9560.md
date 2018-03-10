@@ -40,3 +40,18 @@ This update took over two days to finish.  After numerous failures and system re
 After installing Windows 10 Fall Creators Update 1709, go to Settings -> Windows Update to install more updates.
 ## Create a recovery drive
 The instructions on how to create recovery drive are available on [Microsoft support site](https://support.microsoft.com/en-us/help/4026852/windows-create-a-recovery-drive).  This is worth doing in case we need to recover to the latest Windows version.
+
+## Ubuntu Installation
+### Change SATA Operation to AHCI
+1. **Change advanced Startup Options** -> **Restart Now** -> **Troubleshoot** -> **Advanced Options** -> **Startup Settings** -> **Restart**
+2. Press **F12** during restart, choose BIOS Setup from the menu on the screen.
+3. Go to **Settings** -> **System Configuration** -> **SATA Operation** and change SATA Operation from **RAID On** to **AHCI**.
+4. Read the message in the **Warning** dialog, and if you agree, press **Yes**.
+5. Press **Apply** and **Exit**.
+6. Laptop reboots and shows boot options enabled in step **1**.
+7. Choose **4 Enable Safe Mode**
+8. In **Control Panel** -> **Device Manager** check that the **IDE ATA/ATAPI controller** is **Intel(R) 100 Series/C230 Chipset Family SATA AHCI Controller**.  This will allow rebooting normally to Windows 10.
+9. Reboot normally to Windows 10.
+10. If you reboot again, **F12** -> **BIOS Setup** -> **SATA Operation**, SATA Operation should be **AHCI**.
+
+### Install Ubuntu
