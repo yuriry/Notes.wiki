@@ -66,8 +66,9 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 ## Install Ubuntu
 1. Shutdown the laptop, insert bootable Ubuntu flash drive prepared earlier.
 2. Power on, press **F12** during startup, boot using the flash drive.
-3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **Ctl+X** or **F10** to boot Ununtu.
-4. Click **Install Ubuntu 17.10** icon on the desktop.
+3. Choose **Try Ubuntu without installing**, press **e**, and at the end of the ```linux``` line add ```nouveau.modeset=0```, then press **Ctl+X** or **F10** to boot Ubuntu.  (Editing ```linux``` does not seem necessary for Ubuntu 18.04)
+4. If you are installing Ubuntu 18.04, apply [this workaround](https://bugs.launchpad.net/ubuntu/+source/ubiquity/+bug/1751252/comments/14) before launching the installer. 
+ Click **Install Ubuntu 17.10** (or 18.04) icon on the desktop.
 5. Select Language, connect to WiFi
 6. Select **Install third-party software for graphic and Wi-Fi hardware, Flash, MP3 and other media**, check **Turn off Secure Boot** and enter a password that will be required later.
 7. If you shrank Windows 10 partition as described earlier, **Installation type** screen will offer **Install Ubuntu alongside Windows Boot Manager**.  Choose this option and click **Install Now**.
