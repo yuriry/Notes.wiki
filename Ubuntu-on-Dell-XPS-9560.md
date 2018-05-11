@@ -76,12 +76,15 @@ The instructions on how to create recovery drive are available on [Microsoft sup
 9. Finish [the remaining steps](https://tutorials.ubuntu.com/tutorial/tutorial-install-ubuntu-desktop#0) of the installation wizard.
 10. After finishing installation, the installation wizard will ask to reboot the laptop.  After rebooting, the system will present the boot menu with various login options.
 ## Optional steps
-### Laptop freezes during boot
+### Ubuntu 17.10 freezes during boot
 If your laptop freezes when starting Ubuntu, you may need to set ```nouveau.modeset=0``` at the end of ```linux``` line in the boot menu as described earlier.  After booting Ubuntu, you may want to add ```nouveau.modeset=0``` option to /etc/default/grub:
 ```
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash nouveau.modeset=0"
 ``` 
 ```sudo update-grub``` will re-generate the grub boot menu using new settings.
+
+### Ubuntu 18.04 freezes after entering password at login screen
+Apply [this workaround](https://askubuntu.com/a/1029896) to install ```nvidia-390```
 
 ### Update software
 Run **Software Updater** to install the latest updates
