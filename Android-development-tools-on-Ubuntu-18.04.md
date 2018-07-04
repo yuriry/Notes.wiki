@@ -8,3 +8,5 @@
     ```sudo addgroup libvirtd```
   - Add yourself to libvirtd group<br/>
     ```sudo adduser `id -un` libvirtd```
+
+Ubuntu [KVM installation instructions](https://help.ubuntu.com/community/KVM/Installation)
