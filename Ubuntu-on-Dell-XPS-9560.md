@@ -109,13 +109,4 @@ sudo rm /etc/X11/xorg.conf
 Do not forget to restore ```nouveau.modeset=0``` option.
 
 ### Font size in the grub boot menu
-If text in your grub boot menu is too small, follow [this post](http://blog.wxm.be/2014/08/29/increase-font-in-grub-for-high-dpi.html). In my case I had to increase the font size to 32:
-```
-sudo grub-mkfont --output=/boot/grub/fonts/DejaVuSansMono32.pf2 \
-  --size=32 /usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf
-```
-And in /etc/default/grub set
-```
-GRUB_FONT=/boot/grub/fonts/DejaVuSansMono32.pf2
-```
-Then run ```sudo update-grub```.
+If text in your grub boot menu is too small, follow [this post](https://askubuntu.com/a/142332). In my case I simply set ```GRUB_GFXMODE=1024x768``` and ran ```sudo update-grub```.
