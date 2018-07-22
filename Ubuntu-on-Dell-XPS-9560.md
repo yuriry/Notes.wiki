@@ -112,5 +112,5 @@ Do not forget to restore ```nouveau.modeset=0``` option.
 If text in your grub boot menu is too small, follow [this post](https://askubuntu.com/a/142332). In my case I simply set ```GRUB_GFXMODE=1024x768``` in ```/etc/default/grub``` and ran ```sudo update-grub```.
 
 ### Google Drive access
-After investigating various options I chosen [overGrive](https://www.thefanclub.co.za/overgrive) as the closest approximation of Google Drive version for Mac.
+After investigating various options I chose [overGrive](https://www.thefanclub.co.za/overgrive) as the closest approximation of Google Drive version for Mac.
 
