@@ -109,4 +109,4 @@ sudo rm /etc/X11/xorg.conf
 Do not forget to restore ```nouveau.modeset=0``` option.
 
 ### Font size in the grub boot menu
-If text in your grub boot menu is too small, follow [this post](https://askubuntu.com/a/142332). In my case I simply set ```GRUB_GFXMODE=1024x768``` and ran ```sudo update-grub```.
+If text in your grub boot menu is too small, follow [this post](https://askubuntu.com/a/142332). In my case I simply set ```GRUB_GFXMODE=1024x768``` in ```/etc/default/grub``` and ran ```sudo update-grub```.
