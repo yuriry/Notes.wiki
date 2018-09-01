@@ -95,7 +95,7 @@ Install [Chrome browser](https://www.google.com/chrome/)
 ### nVidia video driver
 Install nVidia video driver
 ```
-sudo apt-get install nvidia-352
+sudo apt-get install nvidia-390
 ```
 The installation process will ask you to disable **Secure Boot** option.
 After installing nvidia-352 the ```nouveau.modeset=0``` option can be removed from the grub configuration.
