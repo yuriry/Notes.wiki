@@ -25,3 +25,9 @@ Edit ```~/Library/LaunchAgents/environment.plist```.  The file should look like 
 </dict>
 </plist>
 ```
+The environment variables set in ```environment.plist``` should be available on next login.  Alternatively, the following script can be used to load the variables:
+```bash
+launchctl unload ~/Library/LaunchAgents/environment.plist && \
+launchctl load ~/Library/LaunchAgents/environment.plist && \
+echo SUCCESS || launchctl error $?
+```
