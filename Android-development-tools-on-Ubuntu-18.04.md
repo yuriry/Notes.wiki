@@ -20,6 +20,7 @@
     KVM (version 12) is installed and usable.
     accel
     ````
-
+# [Run apps on a hardware device](https://developer.android.com/studio/run/device)
+Run ```sudo apt-get install android-tools-adb``` to configure default set of ```udev``` rules for all Android devices.
 
 
