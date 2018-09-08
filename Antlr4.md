@@ -5,5 +5,5 @@
 ```bash
 alias antlr4='java -jar /usr/local/share/java/antlr4-4.7.1-complete.jar'
 export CLASSPATH=/usr/local/share/java/antlr4-4.7.1-complete.jar:$CLASSPATH
-alias grun='java -cp  org.antlr.v4.gui.TestRig'
+alias grun='java org.antlr.v4.gui.TestRig'
 ```
