@@ -11,4 +11,8 @@ sudo apt-get install libdbd-pgsql
 ```bash
 sudo apt-get install libdbd-sqlite3
 ```
-
+# Desktop entries
+## Add a searchable desktop entry
+Local desktop entries (application launchers) are stored in ```~/.local/share/applications``` folder. A desktop entry stored there is searchable and can be added to favorites (Gnome side bar).
+## Create a new desktop entry from a command line 
+Run ```gnome-desktop-item-edit --create-new filename.desktop``` to create a new desktop entry called ```filename.desktop```
