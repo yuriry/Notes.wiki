@@ -1,4 +1,3 @@
-# DIY guide for Kotlin Native compiler
 When working with Kotlin Native tools on Multi-Platform Projects, it is important to keep Kotlin comiler, Kotlin Native compiler and libraries your project depends on in sync.  Varios Kotlin libraries, such as serialization, ktor, couroutines, have their own release schedule.  If your project depends on several Kotlin libraries, upgrading to newer Kotlin Native toolchain may fail because the libraries may not be ready yet. This guide attempts to make sure that everything is in sync.
 
 The steps below assume that the main dependency is [Ktor](https://github.com/ktorio/ktor) and the libraries it depends on.  There are many manual changes required, in the future I may look at automating the changes if time permits.
