@@ -26,4 +26,8 @@ To the right:
 ```bash
 gsettings set org.gnome.desktop.wm.preferences button-layout ':close,maximize,minimize'
 ```
-
+# How to trust the HTTPS development certificate
+```bash
+sudo dotnet dev-certs https --export-path /usr/local/share/ca-certificates/dotnet.crt
+sudo update-ca-certificates
+```
