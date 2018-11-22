@@ -31,3 +31,14 @@ launchctl unload ~/Library/LaunchAgents/environment.plist && \
 launchctl load ~/Library/LaunchAgents/environment.plist && \
 echo SUCCESS || launchctl error $?
 ```
+# Merging partitions
+[This post](https://apple.stackexchange.com/a/325322/311438) shows how to merge empty partitions with primary APFS partition.
+Assuming we want to merge ```disk0s3```:
+```bash
+# Delete disk0s3 container
+sudo diskutil apfs deleteContainer disk0s3
+# Erase the volume
+sudo diskutil eraseVolume "Free Space" %noformat% /dev/disk0s3
+# Resize the main disk0s2 container
+sudo diskutil apfs resizeContainer disk0s2 0
+```
