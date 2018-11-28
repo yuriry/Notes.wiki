@@ -42,3 +42,5 @@ sudo diskutil eraseVolume "Free Space" %noformat% /dev/disk0s3
 # Resize the main disk0s2 container
 sudo diskutil apfs resizeContainer disk0s2 0
 ```
+# Tweaking Bootcamp
+[This is a very good post](https://fluentbytes.com/tweaks-after-setting-up-a-mac-book-pro-with-boot-camp-as-a-windows-machine), especially for switching scrolling direction.
