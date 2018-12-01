@@ -43,4 +43,7 @@ sudo diskutil eraseVolume "Free Space" %noformat% /dev/disk0s3
 sudo diskutil apfs resizeContainer disk0s2 0
 ```
 # Tweaking Bootcamp
-[This is a very good post](https://fluentbytes.com/tweaks-after-setting-up-a-mac-book-pro-with-boot-camp-as-a-windows-machine), especially for switching scrolling direction.
+[This is a very good post](https://fluentbytes.com/tweaks-after-setting-up-a-mac-book-pro-with-boot-camp-as-a-windows-machine), especially for switching scrolling direction (in admin mode):
+```PowerShell
+Get-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Enum\HID\*\*\Device` Parameters FlipFlopWheel -EA 0 | ForEach-Object { Set-ItemProperty $_.PSPath FlipFlopWheel 1 }
+```
