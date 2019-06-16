@@ -47,3 +47,12 @@ sudo diskutil apfs resizeContainer disk0s2 0
 ```PowerShell
 Get-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Enum\HID\*\*\Device` Parameters FlipFlopWheel -EA 0 | ForEach-Object { Set-ItemProperty $_.PSPath FlipFlopWheel 1 }
 ```
+# Writing to NTFS drive
+Borrowed from [here](https://www.makeuseof.com/tag/write-ntfs-drives-el-capitan-free/).  I use it on Mojave 10.14.5.
+
+Create or edit ```/etc/fstab```
+```
+LABEL=VOLUME_NAME none ntfs rw,auto,nobrowse
+```
+Where ```VOLUME_NAME``` is the volume name given to the NTFS disk during formatting.
+The volume will appear in ```/Volumes``` folder.  You can add it to the Favorites sidebar for easy access and un-mounting.
