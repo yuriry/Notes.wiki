@@ -114,3 +114,31 @@ If text in your grub boot menu is too small, follow [this post](https://askubunt
 ### Google Drive access
 After investigating various options I chose [overGrive](https://www.thefanclub.co.za/overgrive) as the closest approximation of Google Drive version for Mac.
 
+# Restoring grub from live USB
+Please see [Disclaimer](#disclaimer) before following my personal notes.
+
+Out of the blue my dual-boot Dell XPS 9560 stopped offering grub menu.  `boot-repair` failed for me with `Locked-NVram detected` error message, but the steps below worked.  My laptop boots in UEFI mode with secure boot unlocked.
+
+1. List partitions
+```bash
+sudo fdiks -l
+```
+Note Ubuntu and EFI partitions.  In my case they were `/dev/nvme0n1p6` and `/dev/nvme0n1p2` respectively.
+
+2. Mount partitions
+```bash
+sudo mount /dev/nvme0n1p6 /mnt
+sudo mount /dev/nvme0n1p2 /mnt/boot/efi
+```
+
+3. Restore grub
+```bash
+sudo grub-install --boot-directory=/mnt/boot /dev/nvme0n1
+```
+
+4. Un-mount partitions
+```bash
+sudo umount /mnt/boot/efi
+sudo umount /mnt
+```
+5. Reboot the system
