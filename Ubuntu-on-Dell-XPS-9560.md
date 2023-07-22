@@ -142,3 +142,33 @@ sudo umount /mnt/boot/efi
 sudo umount /mnt
 ```
 5. Reboot the system
+
+# Restoring GRUB from Live USB (2nd edition)
+## Boot Repair
+```bash
+sudo add-apt-repository ppa:yannubuntu/boot-repair
+sudo apt update
+sudo apt install boot-repair
+```
+
+## grub-install
+```bash
+mkdir /mnt/os
+mkdir /mnt/efi
+sudo fdisk -l
+# replace nvme0n1* below with your device names for Linux and EFI partitions
+sudo mount /dev/nvme0n1p5 /mnt/os
+sudo mount /dev/nvme0n1p2 /mnt/efi
+sudo grub-install --boot-directory /mnt/os/boot --efi-directory /mnt/efi /dev/nvme0n1
+```
+
+## Force to boot to Ubuntu
+This command is displayed in `boot-repair` dialog that it shows at the end.
+From admin command prompt in Windows:
+```cmd
+bcdedit /set {bootmgr} path EFI\ubuntu\shimx64.efi
+```
+Before running `bcdedit`, make verify the location of the ubuntu `*.efi` file.
+
+[UbuntuBR]:https://help.ubuntu.com/community/Boot-Repair
+[BR]:https://sourceforge.net/p/boot-repair/home/Home/
